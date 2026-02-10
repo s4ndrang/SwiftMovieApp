@@ -6,12 +6,15 @@
 //
 
 import SwiftUI
+import SwiftData
 
 @main
 struct FirstSwiftApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            //ContentView()
+            SwiftUIView()
         }
+        .modelContainer(for: Title.self)
     }
 }
